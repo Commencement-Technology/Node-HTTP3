@@ -2,7 +2,7 @@
   "name": "node-http3",
   "version": "1.0.0",
   "dependencies": {
-    "h3": "^1.7.1"
+    "h3": "^1.15.6"
   },
   "type": "module",
   "author": {
